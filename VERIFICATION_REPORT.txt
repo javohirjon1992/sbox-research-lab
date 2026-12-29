@@ -1,0 +1,29 @@
+S-Box Research Lab 1.0.0
+Author: Javokhir Abdurazzokov
+
+Computed component metrics
+Bijective: true; reference LUT match: true
+NL min/max: 108 / 116; coordinate NL: [116 116 116 116 116 116 116 116]
+Graph AI: 3; algebraic degree: 7
+DU: 6; LAP: 0.078125
+FP / OFP: 0 / 0
+SAC min / max / mean: 0.46875 / 0.53125 / 0.50000
+SAC RMS: 0.016105881350
+DDT[0E][0C]: 4
+
+Comparative scores (reported comparator inputs, not independent comparator verification)
+Original ψ: 0.97247823 (rank 1/22)
+Avalanche / structure ϕ: 0.96855765 (rank 1/22)
+Combined θ: 0.98122279 (rank 1/22)
+Remove structural term: 0.96942025 (rank 1/22)
+Double Nmin and DU: 0.97278692 (rank 1/22)
+AES-normalized DU: 0.94070740 (rank 1/22)
+Linear / differential only: 0.81547619 (rank 8/22)
+
+Image experiments (public test vectors; experimental one-round structure, not secure encryption)
+peppers: 3 channel(s), exact recovery=true, reference ciphertext=true
+sailboat: 3 channel(s), exact recovery=true, reference ciphertext=true
+boat: 1 channel(s), exact recovery=true, reference ciphertext=true
+bridge: 1 channel(s), exact recovery=true, reference ciphertext=true
+
+Interpretation: graph AI, coordinate NL and SAC are component-level descriptors. Scores depend on weighting. Image statistics characterize the complete tested protocol; the protocol is not authenticated.

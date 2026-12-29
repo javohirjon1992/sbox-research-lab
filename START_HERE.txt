@@ -1,0 +1,21 @@
+S-BOX RESEARCH LAB 1.0.0 — WINDOWS x64
+
+1. Extract this ZIP archive.
+2. Double-click SBoxLab.exe. No Python or installation is required.
+3. The program computes and verifies the S-box at startup.
+4. Use Matrices, Comparison, Image experiments and Export results.
+5. For all four image benchmarks, select Image experiments > Run all four.
+6. Optionally run SBoxLabCLI.exe --full --out results from PowerShell.
+
+This release includes native 64-bit Windows desktop and console executables.
+The computational core was tested on Linux, and the Windows executables were
+cross-compiled and checked as PE32+ binaries. Interactive Windows testing is
+still required. The executables are unsigned; Windows may show a reputation
+warning. You can independently build them from the supplied source archive.
+
+This software is for scientific research and reproducibility, not production
+encryption. It uses public test vectors, a one-round image structure and no
+authentication. Benchmark data and code redistribution permissions should be
+confirmed before public release.
+
+Research author: Javokhir Abdurazzokov
