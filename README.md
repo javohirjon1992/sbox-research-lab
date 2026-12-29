@@ -114,7 +114,4 @@ git push -u origin main
 ```
 
 A GitHub Actions build starts when the files are pushed. For a public release, attach the Windows package to a GitHub Release after validating runtime behavior on Windows.
-
-## Citation and data provenance
-
-Use the included `CITATION.cff` for software attribution. The benchmark TIFFs and reference results originate from the user's supplied reproducibility archive. The benchmark identifiers are USC-SIPI 4.2.07, 4.2.06, boat.512 and 5.2.10. Prior to public redistribution, confirm the applicable image and source-code permissions and any applicable restrictions. No third-party data license or open-source license is asserted by this package.
+ 
